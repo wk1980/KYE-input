@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.7",
-    "notes":  "적용해도 원본 사진은 그대로(처리완료에는 사본만), ⚙ 설정에서 처리완료·백업 보관 일수 지정 + [지금 정리](휴지통으로, 백업은 파일마다 최신 1개 유지), 켤 때 하루 한 번 자동 정리, 업데이트 받을 때 인증서 오류 보완",
-    "url":  "https://github.com/wk1980/KYE-input/releases/download/v1.0.7/update-1.0.7.zip",
-    "sha256":  "03a8afdf0980aad62224411062adbb70d4e56f532cc7acabaf89cb286b87b02e"
+ "version": "1.0.8",
+ "notes": "수기 열 정보(엑셀 열·항목번호·기준값) 3가지가 엑셀과 모두 일치할 때만 입력(다르면 회색·빨간 칸, 열 정보에서 고치면 다시 비교), 검수 화면 최대화 버튼, 창은 기본 크기보다 작아지지 않음",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.8/update-1.0.8.zip",
+ "sha256": "65ee0e40f7fa703d149617119faea96f111bc6721fc8969e0af1e3ded35decf5"
 }
