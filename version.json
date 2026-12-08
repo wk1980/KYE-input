@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.1",
-    "notes":  "적용 실패 뒤 프로그램이 저절로 꺼지던 문제 수정, 오류 내용을 기록.txt에 남김",
-    "url":  "https://github.com/wk1980/KYE-input/releases/download/v1.0.1/update-1.0.1.zip",
-    "sha256":  "2dce7ef21da7ca3bea091b88fdd2d7af0ef5e7ede28ba9adb828b88276c42b1e"
+    "version":  "1.0.2",
+    "notes":  "업데이트할 때 CMD 창이 멈추던 문제 수정(창 없이 바로 교체 후 다시 켜짐), 적용 실패해도 앱이 꺼지지 않고 기록.txt에 원인 남김",
+    "url":  "https://github.com/wk1980/KYE-input/releases/download/v1.0.2/update-1.0.2.zip",
+    "sha256":  "0f04160db85b7f285776914bd10ab504ffcee2b18bdbb7ddc7bbfda79885ca95"
 }
