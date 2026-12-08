@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "notes": "첫 배포: 수기검사지/측정검사지 사진·엑셀 입력, 손글씨 학습, 예전 양식 지원, 업데이트 버튼",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.0/update-1.0.0.zip",
- "sha256": "d38515ca2e98a5f66525fc03bd8e3c7a575ee08c704b7b2140f29d4e1dc62f3a"
+    "version":  "1.0.1",
+    "notes":  "적용 실패 뒤 프로그램이 저절로 꺼지던 문제 수정, 오류 내용을 기록.txt에 남김",
+    "url":  "https://github.com/wk1980/KYE-input/releases/download/v1.0.1/update-1.0.1.zip",
+    "sha256":  "2dce7ef21da7ca3bea091b88fdd2d7af0ef5e7ede28ba9adb828b88276c42b1e"
 }
