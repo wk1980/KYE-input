@@ -1,6 +1,6 @@
 {
- "version": "1.0.3",
- "notes": "검수 화면에 [엑셀로 저장] 추가: 변환한 내용을 적용과 별개로 엑셀로 저장(수기=기록표+계산값, 측정=측정결과), 저장한 엑셀은 다시 첨부해서 적용 가능",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.3/update-1.0.3.zip",
- "sha256": "00d396954c133b98e45b1204517e02a9c7f179c3b9788baf2788b7f68f0a3bc6"
+ "version": "1.0.4",
+ "notes": "검수 화면에 [원본 숫자 | mm 보기] 전환 추가(mm 보기는 보기 전용, 10 → 0.010), 엑셀로 저장에 '차이값(mm)' 시트 추가(기록표·차이값(mm)·계산값 3개 시트)",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.4/update-1.0.4.zip",
+ "sha256": "63e7b0ea81f941f8809d9c18d40c401ffbbb70f64d6754fbb471466aa90a64bd"
 }
