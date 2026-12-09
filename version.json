@@ -1,6 +1,6 @@
 {
- "version": "1.0.11",
- "notes": "수기: 공차 '0' 양식·좁은 머리 줄 인식, 각인 칸 손글씨 번호와 줄 번호 구분, 인쇄 1→7 오독 보정, 각인 묶음 보정 개선 / 측정: 거꾸로 읽힌 숫자 되돌림(빠지던 줄 복구)",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.11/update-1.0.11.zip",
- "sha256": "9840f567fcb133cd3611066298a7cba6bddc1a483241638e90e0dcfcffec84f3"
+ "version": "1.1.0",
+ "notes": "검수 창 개편(No·구분/마킹·공차 줄, 형상·속성·엑셀 행), 손글씨 도면번호 자동, 각인번호 칸, detail dim UNIT 쌍 자동 늘리기·불량 표시, 수기 새 줄 서식 넓히기, 항목번호 5A 같은 글자 허용",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.1.0/update-1.1.0.zip",
+ "sha256": "e9ac1ea617b4574e331abee87b84b76b9004491c96e4e0c10fdae21cfa975280"
 }
