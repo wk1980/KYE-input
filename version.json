@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "notes": "검수 창 개편(No·구분/마킹·공차 줄, 형상·속성·엑셀 행), 손글씨 도면번호 자동, 각인번호 칸, detail dim UNIT 쌍 자동 늘리기·불량 표시, 수기 새 줄 서식 넓히기, 항목번호 5A 같은 글자 허용",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.1.0/update-1.1.0.zip",
- "sha256": "e9ac1ea617b4574e331abee87b84b76b9004491c96e4e0c10fdae21cfa975280"
+ "version": "1.1.1",
+ "notes": "검수 표 색 규칙(연보라=덮어씀, 가운데 2/3 노랑·연녹색, 고친 칸 연녹색), Enter=맞음 처리 후 다음 노랑 칸으로, 수기 사진 여러 장(1/3·2/3·3/3) 한 번에 넣어 하나로 합치기·사진 장 넘김, 기울어진 사진 줄 묶기 보정, 각인 끝 번호 글자 보정",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.1.1/update-1.1.1.zip",
+ "sha256": "2b1a5f21fdb081cf8046a1e7678eb88089bdf8c2026c7a73d4a6cd7b856b21e5"
 }
