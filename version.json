@@ -1,6 +1,6 @@
 {
- "version": "1.0.10",
- "notes": "수기검사지 줄 수 10줄 → 99줄까지 읽기 (20줄·30줄 양식도 전부 나옴)",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.10/update-1.0.10.zip",
- "sha256": "bd1635f93ccec8c1909e2dd03ff58f53b21dd9e07a6f1c8c384e567c6001f87e"
+ "version": "1.0.11",
+ "notes": "수기: 공차 '0' 양식·좁은 머리 줄 인식, 각인 칸 손글씨 번호와 줄 번호 구분, 인쇄 1→7 오독 보정, 각인 묶음 보정 개선 / 측정: 거꾸로 읽힌 숫자 되돌림(빠지던 줄 복구)",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.11/update-1.0.11.zip",
+ "sha256": "9840f567fcb133cd3611066298a7cba6bddc1a483241638e90e0dcfcffec84f3"
 }
