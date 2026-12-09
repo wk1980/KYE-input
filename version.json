@@ -1,6 +1,6 @@
 {
- "version": "1.0.9",
- "notes": "인터넷 AI(구글 Gemini 무료) 스위치 추가: 켜면 수기검사지를 한 번 더 읽어 PC 판독과 비교(같으면 확정, 다르면 노랑), 설정에서 [연결 확인] 녹색이면 바로 등록·자동 켜짐, 무료 한도 소진 시 자동 꺼짐·오후 5시쯤 자동 재개, 오늘/이번 달/전체 요청·토큰 사용량 표시, 키는 이 PC에만 암호화 저장",
- "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.9/update-1.0.9.zip",
- "sha256": "37be7893b35f6c5fba7d572a1ac092a5c5e4c35d62c849e6f9fc4fc634254503"
+ "version": "1.0.10",
+ "notes": "수기검사지 줄 수 10줄 → 99줄까지 읽기 (20줄·30줄 양식도 전부 나옴)",
+ "url": "https://github.com/wk1980/KYE-input/releases/download/v1.0.10/update-1.0.10.zip",
+ "sha256": "bd1635f93ccec8c1909e2dd03ff58f53b21dd9e07a6f1c8c384e567c6001f87e"
 }
